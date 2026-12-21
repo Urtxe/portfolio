@@ -56,6 +56,9 @@ test("el build publica HTML completo, enlaces internos válidos y SEO coherente"
     "images/balance-laboral.webp",
     "images/carpinteria-alex-val.webp",
     "images/kotxea-app.webp",
+    "images/presia.webp",
+    "images/meritum.webp",
+    "images/oreinbike.webp",
     "images/social-card.png",
     "favicon.svg",
   ])

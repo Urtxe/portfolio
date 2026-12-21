@@ -95,6 +95,20 @@ function SectionHeading({
   );
 }
 function ProjectArt({ project }: { project: Project }) {
+  if (project.screenshot) {
+    return (
+      <div className="project-art project-screenshot">
+        <img
+          src={`${import.meta.env.BASE_URL}images/${project.screenshot.file}`}
+          alt={project.screenshot.alt}
+          width="1440"
+          height="900"
+          loading="lazy"
+        />
+        <span className="screenshot-label">{project.screenshot.caption}</span>
+      </div>
+    );
+  }
   return (
     <div className={`project-art art-${project.visual}`} aria-hidden="true">
       <span className="art-label">{project.category.split(" · ")[0]}</span>

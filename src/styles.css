@@ -1171,6 +1171,28 @@ ul {
   padding: 22px 26px;
   color: #dac8ed;
 }
+.project-screenshot {
+  padding: 0;
+  background: var(--surface);
+}
+.project-screenshot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  display: block;
+}
+.screenshot-label {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: #171322e8;
+  color: #fff;
+  font-size: 9px;
+  letter-spacing: 0.6px;
+}
 @media (prefers-reduced-motion: no-preference) {
   .project-art::after {
     content: "";

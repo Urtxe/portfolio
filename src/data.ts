@@ -27,6 +27,7 @@ export type Project = {
   technologies: string[];
   visual: "kitchen" | "layers" | "bike" | "wood";
   concept: string;
+  screenshot?: { file: string; alt: string; caption: string };
   link?: string;
 };
 export const projects: Project[] = [
@@ -38,6 +39,11 @@ export const projects: Project[] = [
     status: "En desarrollo · piloto propuesto",
     visual: "layers",
     concept: "Proyecto en desarrollo",
+    screenshot: {
+      file: "presia.webp",
+      alt: "Portada de Presia con una muestra ilustrativa del seguimiento de presupuestos",
+      caption: "CAPTURA LOCAL · DATOS ILUSTRATIVOS",
+    },
     description: "Seguimiento comercial para empresas de climatización y aerotermia.",
     detail:
       "Una herramienta para organizar presupuestos, contactos y próximas acciones. Integra roles de equipo, importación de datos y seguimiento de clientes con revisión y consentimiento. Desarrollada con Django y preparada para PostgreSQL y Docker.",
@@ -51,6 +57,11 @@ export const projects: Project[] = [
     status: "En desarrollo · versión de prueba",
     visual: "layers",
     concept: "Versión de prueba",
+    screenshot: {
+      file: "meritum.webp",
+      alt: "Portada de Meritum con una muestra de trayectoria académica",
+      caption: "CAPTURA · VERSIÓN DE PRUEBA",
+    },
     link: "https://pi4-urtxe.tailb33363.ts.net",
     description: "Gestión de méritos e información académica.",
     detail:
@@ -65,6 +76,11 @@ export const projects: Project[] = [
     status: "Demo pública · dominio pendiente",
     visual: "bike",
     concept: "Publicación en dominio del cliente pendiente",
+    screenshot: {
+      file: "oreinbike.webp",
+      alt: "Portada de Oreinbike con una vista aérea de instalaciones de bicicleta",
+      caption: "CAPTURA · DEMO PÚBLICA",
+    },
     description: "Web de una iniciativa vinculada a la cultura MTB.",
     detail:
       "Proyecto web en euskera sobre infraestructuras ciclistas, instalaciones, comunidad y formación MTB. Incluye presentación de servicios, trabajos realizados y galerías. Desarrollado y pendiente de su despliegue en un dominio propio del cliente.",
