@@ -375,9 +375,9 @@ function App() {
                 </span>
               </h1>
               <p className="hero-description">
-                Desarrollador Full-Stack en PKF Attest. Trabajo con Python,
-                JavaScript y Docker, y creo proyectos propios de desarrollo web,
-                inteligencia artificial y automatización.
+                Desarrollador Full-Stack en PKF Attest. Creo aplicaciones que
+                responden a necesidades reales, desde la interfaz hasta los datos
+                y el despliegue, con Python, JavaScript y Docker.
               </p>
               <div className="hero-buttons">
                 <a href="#proyectos" className="button primary-button">
@@ -534,7 +534,7 @@ function App() {
             title="Aplicaciones y proyectos web."
           >
             Balance Laboral es mi aplicación principal. También desarrollo
-            aplicaciones propias y webs para clientes.
+            herramientas para necesidades concretas y webs para clientes.
           </SectionHeading>
           <article className="featured-project" aria-labelledby="balance-title">
             <div className="featured-copy">
@@ -598,7 +598,8 @@ function App() {
                   para la lógica de servidor y Firebase Hosting para
                   publicación. Calendarios por localidad y sector, históricos
                   anuales, funciones gratuitas y Premium e integración de
-                  convenios mediante embeddings y recuperación documental.
+                  convenios mediante embeddings y recuperación documental para
+                  ayudar al asesor de IA a responder con información relevante.
                 </p>
               </details>
               <div className="featured-links">
@@ -692,6 +693,17 @@ function App() {
               <Tags
                 items={["HTML / CSS", "JavaScript", "Web3Forms", "GitHub Pages"]}
               />
+              <details className="project-details">
+                <summary>
+                  Diseño y decisiones técnicas <Plus size={13} />
+                </summary>
+                <p>
+                  Una web adaptada a la identidad del oficio, con imágenes
+                  optimizadas y una galería accesible para mostrar los trabajos.
+                  El formulario utiliza Web3Forms y hCaptcha, y la web está
+                  publicada en GitHub Pages.
+                </p>
+              </details>
               <div className="featured-links">
                 <External
                   href="https://alejandrovalcarpinteria.es/"
@@ -763,7 +775,8 @@ function App() {
                 Aplicación para organizar viajes compartidos con varios grupos
                 y participantes. Registra quién conduce y quién viaja, consulta
                 el historial y calcula el balance de cada persona. Los datos
-                se sincronizan entre dispositivos.
+                se sincronizan entre dispositivos para que cada grupo pueda
+                consultar un historial compartido.
               </p>
               <ul className="feature-list">
                 <li>
@@ -882,8 +895,9 @@ function App() {
             <p>
               Mi trayectoria anterior está vinculada a la hostelería, donde
               trabajé durante más de 15 años, aproximadamente diez en el entorno
-              de NH. Después decidí orientar mi carrera hacia el desarrollo de
-              software.
+              de NH. Esa experiencia me acercó a las necesidades del día a día
+              de trabajadores y negocios. Después decidí orientar mi carrera
+              hacia el desarrollo de software.
             </p>
             <p>
               Completé el ciclo de Desarrollo de Aplicaciones Web en ILERNA en
@@ -899,9 +913,9 @@ function App() {
               durante mi etapa en hostelería.
             </p>
             <p>
-              También utilizo herramientas de inteligencia artificial como apoyo
-              al desarrollo e integro funcionalidades de IA y automatización en
-              aplicaciones propias.
+              También utilizo inteligencia artificial como apoyo al desarrollo.
+              En Balance Laboral, por ejemplo, integro un asesor que recupera
+              información documental para ayudar a responder consultas.
             </p>
           </div>
         </section>

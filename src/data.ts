@@ -31,8 +31,21 @@ export type Project = {
 };
 export const projects: Project[] = [
   {
-    id: "meritum",
+    id: "presia",
     number: "04",
+    name: "Presia",
+    category: "Aplicación · Full-Stack",
+    status: "En desarrollo · piloto propuesto",
+    visual: "layers",
+    concept: "Proyecto en desarrollo",
+    description: "Seguimiento comercial para empresas de climatización y aerotermia.",
+    detail:
+      "Una herramienta para organizar presupuestos, contactos y próximas acciones. Integra roles de equipo, importación de datos y seguimiento de clientes con revisión y consentimiento. Desarrollada con Django y preparada para PostgreSQL y Docker.",
+    technologies: ["Python", "Django", "PostgreSQL", "Docker"],
+  },
+  {
+    id: "meritum",
+    number: "05",
     name: "Meritum",
     category: "Aplicación · Full-Stack",
     status: "En desarrollo · versión de prueba",
@@ -46,7 +59,7 @@ export const projects: Project[] = [
   },
   {
     id: "oreinbike",
-    number: "05",
+    number: "06",
     name: "Oreinbike",
     category: "Web · Proyecto para cliente",
     status: "Demo pública · dominio pendiente",
